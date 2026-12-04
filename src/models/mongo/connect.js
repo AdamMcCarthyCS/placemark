@@ -41,6 +41,6 @@ export function connectMongo() {
     console.log(`database connected to ${this.name} on ${this.host}`);
     adminSeed();
     // allow seeding for demonstration purposes
-    // seed();
+    seed();
   });
 }
